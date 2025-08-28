@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wave Function Collapse Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="shell">
+    <header>
+      <h1>Wave Function Collapse Lab</h1>
+      <p>Constraint propagation terrain synthesis with entropy minimization and contradiction detection.</p>
+    </header>
+
+    <section class="controls">
+      <label>Grid W <input id="gridW" type="range" min="14" max="42" value="28" /></label>
+      <label>Grid H <input id="gridH" type="range" min="10" max="30" value="18" /></label>
+      <label>Speed <input id="speed" type="range" min="1" max="100" value="62" /></label>
+      <button id="regen">Regenerate</button>
+      <button id="step">Step</button>
+      <button id="run">Run</button>
+      <button id="reset">Reset Grid</button>
+      <span id="status">Ready</span>
+    </section>
+
+    <canvas id="grid" width="1120" height="620"></canvas>
+
+    <section id="metrics" class="metrics"></section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
